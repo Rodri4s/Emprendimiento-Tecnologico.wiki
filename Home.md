@@ -21,18 +21,14 @@ reduce la necesidad de mantener la completa concentración del operador, lo cual
 reducir los errores, disminuir la fatiga y aumentar la fabricación de piezas ensambladas en su
 jornada laboral de forma correcta.
 
-# Probemática
-
 # Métricas
 
 # Solución
 ## Diagrama de Flujo
+## Software
+## Hardware
+## Diseños CAD
 
-## Medios Usados
-### Software
-### Hardware
-### Diseños CAD
-
-## Implementación
+# Implementación
 
 ## Modelo de Negocios
