@@ -25,10 +25,10 @@ reducir los errores, disminuir la fatiga y aumentar la fabricación de piezas en
 jornada laboral de forma correcta.
 
 # Métricas
-![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Metricas.jpg)
+![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Metricas.jpg)
 
 # Descubrimientos
-![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Descubrimientos.jpg)
+![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Descubrimientos.jpg)
 
 # [Solución](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Soluci%C3%B3n)
 
