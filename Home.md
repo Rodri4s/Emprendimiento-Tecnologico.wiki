@@ -23,6 +23,7 @@ jornada laboral de forma correcta.
 
 # Métricas
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Metricas.jpg)
+# Descubrimientos
 # Solución
 ## Diagrama de Flujo
 ## Software
