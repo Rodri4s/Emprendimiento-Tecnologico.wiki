@@ -41,4 +41,6 @@ jornada laboral de forma correcta.
 # Implementación
 
 # Modelo de Negocios
+
 # Documentación del Proyecto
+Se realizó una documentación completa de los resultados obtenidos por el proyecto generado que se puede encontrar en la siguiente [liga](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Evidencia%201.pdf)
