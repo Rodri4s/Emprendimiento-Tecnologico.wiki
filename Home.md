@@ -3,6 +3,9 @@ El Sistema de Guía de Ensamblado es un prototipo desarrollado por:
 * **[Rodrigo Rodas Barrera](https://github.com/Rodri4s)**  
 * **[Juan Francisco Valenzuela Díaz]()** 
 * **[Juan Antonio Ávila Samayoa]()**  
+* **[Paulina Dávila Verástegui ]()**
+* **[Danya Rivera López	]()**
+* **[Mariely Charles Rodríguez]()**
 
 # Introducción
 En base a la problemática presentada sobre los errores que se encuentran en una estación de
