@@ -32,7 +32,7 @@ jornada laboral de forma correcta.
 
 # [Solución](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Soluci%C3%B3n)
 <video width="640" height="360" controls>
-  <source src="[URL_OF_VIDEO_FILE](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Prototipado.mp4)" type="video/mp4">
+  <source src="[https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Prototipado.mp4]" type="video/mp4">
 </video>
 
 
