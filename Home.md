@@ -31,4 +31,4 @@ jornada laboral de forma correcta.
 
 # Implementación
 
-## Modelo de Negocios
+# Modelo de Negocios
