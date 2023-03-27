@@ -1,6 +1,6 @@
 # Integrantes
 El Sistema de Guía de Ensamblado es un prototipo desarrollado por: 
-* **[Rodrigo Rodas](https://github.com/Rodri4s)**  
+* **[Rodrigo Rodas Barrera](https://github.com/Rodri4s)**  
 * **[Juan Francisco Valenzuela Díaz]()** 
 * **[Juan Antonio Ávila Samayoa]()**  
 
