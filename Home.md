@@ -1,3 +1,6 @@
+# Integrantes
+
+
 # Introducción
 En base a la problemática presentada sobre los errores que se encuentran en una estación de
 ensamblado que se maneja de forma manual, como equipo se decidió hacer un prototipo que
