@@ -22,7 +22,7 @@ reducir los errores, disminuir la fatiga y aumentar la fabricación de piezas en
 jornada laboral de forma correcta.
 
 # Métricas
-
+![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Metricas.jpg)
 # Solución
 ## Diagrama de Flujo
 ## Software
