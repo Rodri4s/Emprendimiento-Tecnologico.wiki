@@ -2,7 +2,7 @@
 Gaaarra es un prototipo desarrollado por: 
 * **[Rodrigo Rodas](https://github.com/Rodri4s)**  
 * **[Juan Francisco Valenzuela Díaz]()** 
-* **[Juan Antonio Ávila]()**  
+* **[Juan Antonio Ávila Samayoa]()**  
 
 # Introducción
 En base a la problemática presentada sobre los errores que se encuentran en una estación de
