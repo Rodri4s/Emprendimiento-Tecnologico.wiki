@@ -30,7 +30,7 @@ jornada laboral de forma correcta.
 # [Solución](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Soluci%C3%B3n)
 
 
-# Implementación
+# [Implementación](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Implementaci%C3%B3n)
 
 # [Modelo de Negocios](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Modelo-de-Negocios)
 
