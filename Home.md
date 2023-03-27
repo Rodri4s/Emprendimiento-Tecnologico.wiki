@@ -26,7 +26,10 @@ jornada laboral de forma correcta.
 
 # Métricas
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Metricas.jpg)
+
 # Descubrimientos
+![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Descubrimientos.jpg)
+
 # [Solución](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Soluci%C3%B3n)
 
 
