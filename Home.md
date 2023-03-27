@@ -20,3 +20,19 @@ Y la razón por la cual se cree que esta propuesta soluciona las necesidades del
 reduce la necesidad de mantener la completa concentración del operador, lo cual también ayuda a
 reducir los errores, disminuir la fatiga y aumentar la fabricación de piezas ensambladas en su
 jornada laboral de forma correcta.
+
+# Probemática
+
+# Métricas
+
+# Solución
+## Diagrama de Flujo
+
+## Medios Usados
+### Software
+### Hardware
+### Diseños CAD
+
+## Implementación
+
+## Modelo de Negocios
