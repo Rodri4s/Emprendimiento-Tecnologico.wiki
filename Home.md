@@ -27,7 +27,7 @@ jornada laboral de forma correcta.
 # Métricas
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Metricas.jpg)
 # Descubrimientos
-# Solución
+# ![Solución](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Soluci%C3%B3n)
 
 
 # Implementación
