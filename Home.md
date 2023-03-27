@@ -29,6 +29,7 @@ jornada laboral de forma correcta.
 # Descubrimientos
 # Solución
 ## Diagrama de Flujo
+![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Diagrama%20de%20Flujo.jpg)
 ## Software
 ## Hardware
 ## Diseños CAD
