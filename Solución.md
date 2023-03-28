@@ -8,4 +8,5 @@ En la imagen anterior se puede observar un diagrama de flujo que demuestra cómo
 ### Proyección del Proceso
 
 ## Hardware
+![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Hardware.jpg)
 ### Diseños CAD
