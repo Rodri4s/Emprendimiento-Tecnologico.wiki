@@ -30,6 +30,7 @@ Como métricas relevantes para este proyecto, se pueden considerar las siguiente
 En general, estas métricas están relacionadas con la mejora de la eficiencia y la reducción de errores en el proceso de ensamblaje de la pieza. Al medir estas métricas, se puede determinar si el proyecto ha logrado sus objetivos y si se ha producido una mejora significativa en el proceso de ensamblaje.  
 
 # Descubrimientos
+Previo a la aplicación del prototipo, se realizaron varias pruebas para ensamblar el rompecabezas de forma manual y se obtuvieron los siguientes resultados:  
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Descubrimientos.jpg)
 
 # [Solución](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Soluci%C3%B3n)
