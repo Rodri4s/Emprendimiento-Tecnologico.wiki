@@ -39,9 +39,9 @@ Al presionar el siguiente link ([Solución](https://github.com/Rodri4s/Emprendim
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Prototipado.gif) 
 
 
-# [6. Implementación](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Implementaci%C3%B3n)
+# [6. Implementación](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/6.-Implementaci%C3%B3n)
 
-# [7. Modelo de Negocios](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Modelo-de-Negocios)
+# [7. Modelo de Negocios](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/7.-Modelo-de-Negocios)
 
 # 8. Documentación del Proyecto
 Se realizó una documentación completa de los resultados obtenidos por el proyecto generado, la cual se encuentra en la siguiente [liga.](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Evidencia%201.pdf)
