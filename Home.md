@@ -14,7 +14,7 @@ ayudara a reducir errores y maximizar la producción de ensambles en un día lab
 se propuso utilizar la inteligencia artificial para ayudar al usuario a ensamblar un **rompecabezas** en el
 menor tiempo posible.  
 
-La propuesta de solución permite al usuario ensamblar un producto en el menor tiempo posible
+La propuesta de solución permite al usuario ensamblar un rompecabezas en el menor tiempo posible
 utilizando inteligencia artificial con las piezas para luego generar una tipo guía que permitiera
 minimizar errores y minimizar el nivel de concentración necesaria por parte del operador, lo que
 ayuda al operador a realizar el trabajo de forma más eficiente.  
