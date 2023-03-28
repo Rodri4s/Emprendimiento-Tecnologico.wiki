@@ -35,7 +35,7 @@ Previo a la aplicación del prototipo, se realizaron varias pruebas para ensambl
 Tras haber implementado el prototipo en este proceso de ensamble, se descubrió que el ensamblado del rompecabezas se podía completar en un 20% más rápido  y con un 100% de reducción de errores.
 
 # 5. Solución
-Al presionar el siguiente link ([Solución](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/5.-Soluci%C3%B3n)), se puede observar toda la documentación generada para la creación del prototipo y abajo se puede observar un video de su aplicación.  
+Al presionar el [siguiente link](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/5.-Soluci%C3%B3n)), se puede observar toda la documentación generada para la creación del prototipo y abajo se puede observar un video de su aplicación.  
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Prototipado.gif) 
 
 
