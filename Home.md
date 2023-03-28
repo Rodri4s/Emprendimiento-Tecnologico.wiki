@@ -31,7 +31,8 @@ En general, estas métricas están relacionadas con la mejora de la eficiencia y
 
 # Descubrimientos
 Previo a la aplicación del prototipo, se realizaron varias pruebas para ensamblar el rompecabezas de forma manual y se obtuvieron los siguientes resultados:  
-![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Descubrimientos.jpg)
+![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Descubrimientos.jpg)  
+Tras haber implementado el prototipo en este proceso de ensamble, se descubrió que el ensamblado del rompecabezas se podía completar en un 20% más rápido  y con un 0% de error humano.
 
 # [Solución](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Soluci%C3%B3n)
 Al presionar el link anterior se puede observar toda la documentación generada para la creación del prototipo y abajo se puede observar un video de su aplicación.  
