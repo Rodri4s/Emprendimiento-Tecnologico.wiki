@@ -5,6 +5,6 @@ En la imagen anterior se puede observar un diagrama de flujo que demuestra cómo
 ### Recolección de Piezas
 ### Inteligencia Artificial
 ### Comunicación API
-### Proyección de Resultados
+### Proyección del Proceso
 ## Hardware
 ## Diseños CAD
