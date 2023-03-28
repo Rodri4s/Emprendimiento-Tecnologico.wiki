@@ -1,5 +1,3 @@
-## Hardware
-### Diseños CAD
 ## Diagrama de Flujo
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Diagrama%20de%20Flujo.jpg)  
 En la imagen anterior se puede observar un diagrama de flujo que demuestra cómo se fue desarrollando la programación del proyecto a través de tres programas principales, los cuales se irán explicando más adelante.  
@@ -9,3 +7,5 @@ En la imagen anterior se puede observar un diagrama de flujo que demuestra cómo
 ### Comunicación API
 ### Proyección del Proceso
 
+## Hardware
+### Diseños CAD
