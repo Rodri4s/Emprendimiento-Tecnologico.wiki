@@ -43,4 +43,4 @@ Al presionar el link anterior se puede observar toda la documentación generada 
 # [Modelo de Negocios](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Modelo-de-Negocios)
 
 # Documentación del Proyecto
-Se realizó una documentación completa de los resultados obtenidos por el proyecto generado que se puede encontrar en la siguiente [liga.](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Evidencia%201.pdf)
+Se realizó una documentación completa de los resultados obtenidos por el proyecto generado, la cual se encuentra en la siguiente [liga.](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Evidencia%201.pdf)
