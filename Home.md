@@ -31,6 +31,7 @@ jornada laboral de forma correcta.
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Descubrimientos.jpg)
 
 # [Solución](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Soluci%C3%B3n)
+Al presionar el link anterior se puede observar toda la documentación generada para la creación del prototipo y abajo se puede observar un video de su aplicación.  
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Prototipado.gif) 
 
 
