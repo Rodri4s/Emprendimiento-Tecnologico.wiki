@@ -11,7 +11,7 @@ El Sistema de Guía de Ensamblado es un prototipo desarrollado por:
 En base a la problemática presentada sobre los errores que se encuentran en una estación de
 ensamblado que se maneja de forma manual, como equipo se decidió hacer un prototipo que
 ayudara a reducir errores y maximizar la producción de ensambles en un día laboral. Para lograrlo,
-se propuso utilizar la inteligencia artificial para ayudar al usuario a ensamblar el producto en el
+se propuso utilizar la inteligencia artificial para ayudar al usuario a ensamblar un **rompecabezas** en el
 menor tiempo posible.  
 
 La propuesta de solución permite al usuario ensamblar un producto en el menor tiempo posible
