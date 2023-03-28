@@ -1,4 +1,4 @@
-# Integrantes
+# 1. Integrantes
 El Sistema de Guía de Ensamblado es un prototipo desarrollado por: 
 * **[Rodrigo Rodas Barrera](https://github.com/Rodri4s)**  
 * **[Juan Francisco Valenzuela Díaz]()** 
@@ -7,7 +7,7 @@ El Sistema de Guía de Ensamblado es un prototipo desarrollado por:
 * **[Danya Rivera López	]()**
 * **[Mariely Charles Rodríguez]()**
 
-# 1. Introducción
+# 2. Introducción
 En base a la problemática presentada sobre los errores que se encuentran en una estación de
 ensamblado que se maneja de forma manual, como equipo se decidió hacer un prototipo que
 ayudara a reducir errores y maximizar la producción de ensambles en un día laboral. Para lograrlo,
@@ -24,24 +24,24 @@ reduce la necesidad de mantener la completa concentración del operador, lo cual
 reducir los errores, disminuir la fatiga y aumentar la fabricación de piezas ensambladas en su
 jornada laboral de forma correcta.
 
-# 2. Métricas
+# 3. Métricas
 Como métricas relevantes para este proyecto, se pueden considerar las siguientes:  
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Metricas.jpg)  
 En general, estas métricas están relacionadas con la mejora de la eficiencia y la reducción de errores en el proceso de ensamblaje de la pieza. Al medir estas métricas, se puede determinar si el proyecto ha logrado sus objetivos y si se ha producido una mejora significativa en el proceso de ensamblaje.  
 
-# 3. Descubrimientos
+# 4. Descubrimientos
 Previo a la aplicación del prototipo, se realizaron varias pruebas para ensamblar el rompecabezas de forma manual y se obtuvieron los siguientes resultados:  
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Descubrimientos.jpg)  
 Tras haber implementado el prototipo en este proceso de ensamble, se descubrió que el ensamblado del rompecabezas se podía completar en un 20% más rápido  y con un 100% de reducción de errores.
 
-# [4. Solución](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Soluci%C3%B3n)
+# [5. Solución](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Soluci%C3%B3n)
 Al presionar el link anterior se puede observar toda la documentación generada para la creación del prototipo y abajo se puede observar un video de su aplicación.  
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Prototipado.gif) 
 
 
-# [5. Implementación](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Implementaci%C3%B3n)
+# [6. Implementación](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Implementaci%C3%B3n)
 
-# [6. Modelo de Negocios](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Modelo-de-Negocios)
+# [7. Modelo de Negocios](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Modelo-de-Negocios)
 
-# 7. Documentación del Proyecto
+# 8. Documentación del Proyecto
 Se realizó una documentación completa de los resultados obtenidos por el proyecto generado, la cual se encuentra en la siguiente [liga.](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Evidencia%201.pdf)
