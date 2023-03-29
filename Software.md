@@ -7,3 +7,5 @@ Los programas realizados para este proyecto se realizaron en dos lenguajes de pr
 ## Inteligencia Artificial
 ## Comunicación API
 ## Proyección del Proceso
+
+# [Regresar](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki)
