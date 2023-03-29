@@ -13,7 +13,9 @@ minimizar errores y minimizar el nivel de concentración necesaria por parte del
 ayuda al operador a realizar el trabajo de forma más eficiente.  
 
 # Fases del proyecto
+* **[Hardware](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Hardware)**
 * **[Software](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Software)**
+* **[Modelado de Piezas Cortadas]**
 
 # Prototipo  
 Esperar unos segundos para cargar el video.  
