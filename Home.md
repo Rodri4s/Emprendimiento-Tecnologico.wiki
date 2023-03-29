@@ -1,18 +1,14 @@
-# 1. Integrantes
-El Sistema de Guía de Ensamblado es un prototipo desarrollado por: 
+# Sistema de Guía de Ensamblado 
+Es un prototipo desarrollado por: 
 * **[Rodrigo Rodas Barrera](https://github.com/Rodri4s)**  
 * **[Juan Francisco Valenzuela Díaz]()** 
 * **[Juan Antonio Ávila Samayoa]()**  
 * **[Paulina Dávila Verástegui ]()**
 * **[Danya Rivera López	]()**
-* **[Mariely Charles Rodríguez]()**
+* **[Mariely Charles Rodríguez]()**  
 
-# 2. Introducción
-En base a la problemática presentada sobre los errores que se encuentran en una estación de
-ensamblado que se maneja de forma manual, como equipo se decidió hacer un prototipo que
-ayudara a reducir errores y maximizar la producción de ensambles en un día laboral. Para lograrlo,
-se propuso utilizar la inteligencia artificial para ayudar al usuario a ensamblar un **rompecabezas** en el
-menor tiempo posible.  
+Se propuso utilizar inteligencia artificial para ayudar al usuario a ensamblar un **rompecabezas** en el
+menor tiempo posible, realizando un prototipo que ayudara a reducir errores y maximizar la producción de ensambles en un día laboral.
 
 La propuesta de solución permite al usuario ensamblar un rompecabezas en el menor tiempo posible
 utilizando inteligencia artificial con las piezas para luego generar una tipo guía que permitiera
