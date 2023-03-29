@@ -3,10 +3,7 @@
 En la imagen anterior se puede observar un diagrama de flujo que demuestra cómo se fue desarrollando la programación del proyecto a través de tres programas principales, los cuales se irán explicando más adelante.  
 
 ## Hardware
-![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Hardware.jpg)  
-La conexión utilizada para este proyecto se basaba en conectar una WebCam a través de
-su respectivo cable con entrada USB y un proyector que pueda conectarse a través de un cable
-HDMI o Bluetooth hacia la computadora.  
+
 
 ### Diseños CAD
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Ensamble.jpeg)
