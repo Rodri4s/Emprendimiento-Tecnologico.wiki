@@ -2,7 +2,7 @@
 Es un prototipo desarrollado por: 
 * **[Rodrigo Rodas Barrera](https://github.com/Rodri4s)**  
 * **[Juan Francisco Valenzuela Díaz]()** 
-* **[Juan Antonio Ávila Samayoa]()**  
+* **[Juan Antonio Ávila Samayoa](https://github.com/JosAnt21)**  
 * **[Paulina Dávila Verástegui ]()**
 * **[Danya Rivera López	]()**
 * **[Mariely Charles Rodríguez]()**  
