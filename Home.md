@@ -1,4 +1,4 @@
-# 1. Sistema de Guía de Ensamblado 
+# Sistema de Guía de Ensamblado 
 Es un prototipo desarrollado por: 
 * **[Rodrigo Rodas Barrera](https://github.com/Rodri4s)**  
 * **[Juan Francisco Valenzuela Díaz]()** 
@@ -12,18 +12,9 @@ menor tiempo posible, realizando un prototipo que ayudara a reducir errores y ma
 minimizar errores y minimizar el nivel de concentración necesaria por parte del operador, lo que
 ayuda al operador a realizar el trabajo de forma más eficiente.  
 
-# 2. Métricas
-Como métricas relevantes para este proyecto, se pueden considerar las siguientes:  
-![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Metricas.jpg)  
-En general, estas métricas están relacionadas con la mejora de la eficiencia y la reducción de errores en el proceso de ensamblaje de la pieza. Al medir estas métricas, se puede determinar si el proyecto ha logrado sus objetivos y si se ha producido una mejora significativa en el proceso de ensamblaje.  
+# Fases del proyecto
 
-# 3. Descubrimientos
-Previo a la aplicación del prototipo, se realizaron varias pruebas para ensamblar el rompecabezas de forma manual y se obtuvieron los siguientes resultados:  
-![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Descubrimientos.jpg)  
-Tras haber implementado el prototipo en este proceso de ensamble, se descubrió que el ensamblado del rompecabezas se podía completar en un 20% más rápido  y con un 100% de reducción de errores.
-
-# 4. Solución
-Al presionar el [siguiente link](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/5.-Soluci%C3%B3n), se puede observar toda la documentación generada para la creación del prototipo y abajo se puede observar un video de su aplicación.  
+# Prototipo  
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Prototipado.gif) 
 
 
