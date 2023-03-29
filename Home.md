@@ -8,9 +8,7 @@ Es un prototipo desarrollado por:
 * **[Mariely Charles Rodríguez]()**  
 
 Se propuso utilizar inteligencia artificial para ayudar al usuario a ensamblar un **rompecabezas** en el
-menor tiempo posible, realizando un prototipo que ayudara a reducir errores y maximizar la producción de ensambles en un día laboral, para luego generar una tipo guía que permitiera
-minimizar errores y minimizar el nivel de concentración necesaria por parte del operador, lo que
-ayuda al operador a realizar el trabajo de forma más eficiente.  
+menor tiempo posible, realizando un prototipo que ayudara a reducir errores y maximizar la producción de ensambles en un día laboral, para luego generar una tipo guía que se observara de forma visual y que permitiera minimizar errores y minimizar el nivel de concentración necesaria por parte del operador, lo que ayuda al operador a realizar el trabajo de forma más eficiente.  
 
 # Fases del proyecto
 * **[Hardware](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Hardware)**
