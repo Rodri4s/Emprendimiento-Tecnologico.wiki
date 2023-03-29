@@ -14,7 +14,8 @@ ayuda al operador a realizar el trabajo de forma más eficiente.
 
 # Fases del proyecto
 
-# Prototipo (Esperar unos segundos para cargar el video)  
+# Prototipo  
+Esperar unos segundos para cargar el video  
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Prototipado.gif) 
 
 # Documentación del Proyecto
