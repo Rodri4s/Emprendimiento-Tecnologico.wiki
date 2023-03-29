@@ -17,10 +17,5 @@ ayuda al operador a realizar el trabajo de forma más eficiente.
 # Prototipo  
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Prototipado.gif) 
 
-
-# [5. Implementación](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/6.-Implementaci%C3%B3n)
-
-# [6. Modelo de Negocios](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/7.-Modelo-de-Negocios)
-
 # 7. Documentación del Proyecto
 Se realizó una documentación completa de los resultados obtenidos por el proyecto generado, la cual se encuentra en la siguiente [liga.](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Evidencia%201.pdf)
