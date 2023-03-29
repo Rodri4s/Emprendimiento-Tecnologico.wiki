@@ -17,5 +17,5 @@ ayuda al operador a realizar el trabajo de forma más eficiente.
 # Prototipo  
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Prototipado.gif) 
 
-# 7. Documentación del Proyecto
+# Documentación del Proyecto
 Se realizó una documentación completa de los resultados obtenidos por el proyecto generado, la cual se encuentra en la siguiente [liga.](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Evidencia%201.pdf)
