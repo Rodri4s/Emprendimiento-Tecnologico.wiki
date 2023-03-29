@@ -4,4 +4,4 @@ La conexión utilizada para este proyecto se basaba en conectar una WebCam a tra
 su respectivo cable con entrada USB y un proyector que pueda conectarse a través de un cable HDMI o Bluetooth hacia la computadora.  
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Hardware.jpg)  
 
-# [Regresar](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki)
+# [Regresar a Home](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki)
