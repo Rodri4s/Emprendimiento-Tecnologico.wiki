@@ -383,6 +383,6 @@ def main():
 if __name__ == "__main__":
   main()
 ```
-Manda a llamar a las demás funciones para habilitar su uso obtener el resultado deseado.
+Manda a llamar a las demás funciones para habilitar su uso y obtener el resultado deseado.
 
 # [Regresar a Home](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki)
