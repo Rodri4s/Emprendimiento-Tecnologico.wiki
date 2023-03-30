@@ -25,7 +25,7 @@ import os
 La primer parte del programa se basa en la comunicación con la WebCam y su activación para tomar una foto para luego cortar las ubicaciones en donde se encuentran las 12 piezas del rompecabezas y guardarlas en una carpeta llamada “predicciones” para que luego el programa de inteligencia artificial pueda utilizarlo.
 ```py
 def recortaPuzzles(left, top, right, bottom, name):
-> #Abre la imagen
+  #Abre la imagen
 > img = Image.open("Captura_Piezas.jpg")
 
 > print(img.size)
