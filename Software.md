@@ -10,6 +10,16 @@ Para este programa se utilizan las siguientes librerías:
 * **Image, tkinter:** permite editar las imágenes a través de sus pixeles.
 * **MatlabEngine:** autoriza el uso del MatlabEngine, sus funciones y permitir la conexión entre los programas de Matlab y Python.
 * **OS:** da permiso para modificar las direcciones de las librerías en las que se encuentra el programa. Como guardar archivos en una carpeta deseada y entre otras cosas.
+```ino
+import cv2
+from matplotlib import pyplot as plt
+import matlab.engine
+m= matlab.engine.start_matlab()
+import numpy as np
+from PIL import Image, ImageTk
+import tkinter as tk
+import os
+```
 
 ## Recolección de Piezas
 ## Inteligencia Artificial
