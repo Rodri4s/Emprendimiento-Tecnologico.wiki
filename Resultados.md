@@ -15,3 +15,7 @@ Como métricas relevantes para este proyecto, se pueden considerar las siguiente
 * De las piezas producidas se calculó que se generarían un total de 768 en un promedio de 75 segundos segundos. De los cuales, sólamente 736 rompecabezas ensamblados son funcionales.  
 ## Proceso con Prototipo
 * Tras solucionar el proceso con uso del prototipo, se obtuvieron un total de 960 rompecabezas ensamblados de forma correcta en un promedio de 40 segundos, sin ningún ensamble que haya salido con errores.
+
+# Resultados
+Lo cual nos terminó dando las siguientes ganancias al implementar el sistema:  
+![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Resultados.jpg)
