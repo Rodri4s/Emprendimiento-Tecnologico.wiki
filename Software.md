@@ -197,5 +197,161 @@ Utiliza el API Engine de Matlab para poder utilizar los resultados del programa 
 Esta parte del programa se basa en utilizar la matriz generada por el API Engine para luego mostrar una imagen del tablero guardada en el proyector a la cual se le agregan dos tipo de cuadrados verdes:
 1. Este depende del secuenciador que cada vez que se muestra una ventanilla con la imagen del tablero, agrega un cuadrado verde que va de la mano de un orden predeterminado.
 2. Este siguiente cuadrado depende del índice de la matriz mencionada anteriormente, para que vaya colocándolo en base a la posición en la que se encuentran las piezas y también va de la mano del secuenciador del punto anterior.
+```py
+def addSquare(image, x, y):
+  # Convierte la imagen a un array de numpy
+  img = np.array(image)
+
+  # Define el tamaño del cuadrado
+  size = 70
+
+  # Define el color del cuadrado a verde
+  color = (0, 255, 0)
+
+  # Dibuja el cuadrado en la imagen
+  cv2.rectangle(img, (x - size, y - size), (x + size, y + size), color, -1)
+
+  # Regresa la imagen
+  return img
+```
+```py
+def showImage(image, location):
+  x = location[0]
+  y = location[1]
+
+  #Agrega el cuadrado a la imagen
+  img = addSquare(image, x, y)
+
+  # Ajusta el tamaño de la ventana
+  cv2.namedWindow('image', cv2.WINDOW_NORMAL)
+  cv2.setWindowProperty('image', cv2.WND_PROP_FULLSCREEN, cv2.WINDOW_FULLSCREEN)
+
+  # Muestra la imagen
+  cv2.imshow('image', img)
+
+  # Espera a que se presione una tecla
+  cv2.waitKey(0)
+
+  # Cierra la ventana
+  cv2.destroyAllWindows()
+```
+```py
+def position(timer):
+  if timer == 12:
+    Position = (720, 635)
+  elif timer == 11:
+    Position = (885, 635)
+  elif timer == 10:
+    Position = (1045, 635)
+  elif timer == 9:
+    Position = (1210, 635)
+  elif timer == 8:
+    Position = (720, 480)
+  elif timer == 7:
+    Position = (885, 480)
+  elif timer == 6:
+    Position = (1045, 480)
+  elif timer == 5:
+    Position = (1210, 480)
+  elif timer == 4:
+    Position = (720, 330)
+  elif timer == 3:
+    Position = (885, 330)
+  elif timer == 2:
+    Position = (1045, 330)
+  elif timer == 1:
+    Position = (1210, 330)
+  return Position
+```
+```py
+def otherGreenSq(time, lista):
+  coord = lista.index(time)
+
+  if coord == 11:
+    location = (350, 75)
+    return location
+  elif coord == 10:
+    location = (350, 235)
+    return location
+  elif coord == 9:
+    location = (350, 410)
+    return location
+  elif coord == 8:
+    location = (350, 575)
+    return location
+  elif coord == 7:
+    location = (350, 750)
+    return location
+  elif coord == 6:
+    location = (350, 910)
+    return location
+
+  elif coord == 5:
+    location = (1580, 75)
+    return location
+  elif coord == 4:
+    location = (1580, 235)
+    return location
+  elif coord == 3:
+    location = (1580, 410)
+    return location
+  elif coord == 2:
+    location = (1580, 575)
+    return location
+  elif coord == 1:
+    location = (1580, 750)
+    return location
+  elif coord == 0:
+    location = (1580, 910)
+    return location
+```
+```py
+def secuency(i, timer, lista):
+  punto = position(timer)
+  image_path = "Tablero_ESTE.jpg"
+  img = cv2.imread(image_path, cv2.IMREAD_COLOR)
+
+  positionOut = otherGreenSq(timer, lista)
+  x = positionOut[0]
+  y = positionOut[1]
+
+  if i == 6:
+    Izq1 = addSquare(img, x, y)
+    showImage(Izq1, punto)
+  elif i == 5:
+    Izq2 = addSquare(img, x, y)
+    showImage(Izq2, punto)
+  elif i == 4:
+    Izq3 = addSquare(img, x, y)
+    showImage(Izq3, punto)
+  elif i == 3:
+    Izq4 = addSquare(img, x, y)
+    showImage(Izq4, punto)
+  elif i == 2:
+    Izq5 = addSquare(img, x, y)
+    showImage(Izq5, punto)
+  elif i == 1:
+    Izq6 = addSquare(img, x, y)
+    showImage(Izq6, punto)
+
+  elif i == 12:
+    Der1 = addSquare(img, x, y)
+    showImage(Der1, punto)
+  elif i == 11:
+    Der2 = addSquare(img, x, y)
+    showImage(Der2, punto)
+  elif i == 10:
+    Der3 = addSquare(img, x, y)
+    showImage(Der3, punto)
+  elif i == 9:
+    Der4 = addSquare(img, x, y)
+    showImage(Der4, punto)
+  elif i == 8:
+    Der5 = addSquare(img, x, y)
+    showImage(Der5, punto)
+  elif i == 7:
+    Der6 = addSquare(img, x, y)
+    showImage(Der6, punto) 
+```
 
 # [Regresar a Home](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki)
