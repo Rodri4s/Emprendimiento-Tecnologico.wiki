@@ -362,8 +362,7 @@ def main():
   allPuzzles()
 
   # matlab
-  result = result1,result2,result3,result4,result5,result6,result7,result8,result9,result10,result11,result12=m.AI("C:/Users/josav/Desktop/emprendimiento/predicciones",
-nargout=12)
+  result = result1,result2,result3,result4,result5,result6,result7,result8,result9,result10,result11,result12=m.AI("C:/Users/josav/Desktop/emprendimiento/predicciones", nargout=12)
   print(result1,result2,result3,result4,result5,result6,result7,result8,result9,result10,result11,result12)
   listPuzzle = list(result)
   print(listPuzzle)
@@ -376,6 +375,14 @@ nargout=12)
       pieza = listPuzzle[matrixNum]
       matrixNum += 1
       print(pieza)
+      secuency(pieza, time, listPuzzle)
+      time += 1
+      if time == 13:
+        exit()
+
+if __name__ == "__main__":
+  main()
 ```
+Manda a llamar a las demás funciones para habilitar su uso obtener el resultado deseado.
 
 # [Regresar a Home](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki)
