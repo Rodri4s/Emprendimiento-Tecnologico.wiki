@@ -101,12 +101,53 @@ else
   imds = imageDatastore('Imagenes', ...
     'IncludeSubfolders',true, ...
     'LabelSource','foldernames');
-[imdsTrain,imdsValidation] = splitEachLabel(imds,0.7,'randomized');
-prediccionesImds = imageDatastore('predicciones');
-numTrainImages = numel(imdsTrain.Labels);
-idx = randperm(numTrainImages,10);
-% LOAD PRETRAINED
-net = alexnet;
+
+  [imdsTrain,imdsValidation] = splitEachLabel(imds,0.7,'randomized');
+  prediccionesImds = imageDatastore('predicciones');
+
+  numTrainImages = numel(imdsTrain.Labels);
+  idx = randperm(numTrainImages,10);
+
+  % LOAD PRETRAINED
+  net = alexnet;
+  analyzeNetwork(net);
+  inputSize = net.Layers(1).InputSize;
+
+  % REPLACE FINAL LAYERS
+  layersTransfer = net.Layers(1:end-3);
+  numClasses = numel(categories(imdsTrain.Labels));
+
+  layers = [
+  layersTransfer
+  fullyConnectedLayer(numClasses,'WeightLearnRateFactor',20,'BiasLearnRateFacto
+r',20)
+  softmaxLayer
+  classificationLayer];
+  % TRAIN NETWORK
+  pixelRange = [-30 30];
+  imageAugmenter = imageDataAugmenter( ...
+    'RandXReflection',true, ...
+    'RandXTranslation',pixelRange, ...
+    'RandYTranslation',pixelRange);
+  augimdsTrain = augmentedImageDatastore(inputSize(1:2),imdsTrain, ...
+    'DataAugmentation',imageAugmenter);
+
+  augimdsValidation = augmentedImageDatastore(inputSize(1:2),imdsValidation);
+  options = trainingOptions('sgdm', ...
+    'MiniBatchSize',12, ...
+    'MaxEpochs',25, ...
+    'InitialLearnRate',1e-4, ...
+    'Shuffle','every-epoch', ...
+    'ValidationData',augimdsValidation, ...
+    'ValidationFrequency',4, ...
+    'Verbose',false, ...
+    'Plots','training-progress');
+
+  netTransfer = trainNetwork(augimdsTrain,layers,options);
+  
+  % Guardar los datos del modelo entrenado en un archivo .mat
+  save('modelo_entrenado.mat', 'netTransfer');
+end
 ```
 En esta sección del programa se tienen dos opciones, si ya se tiene un modelo entrenado se hace uso de este para que los resultados sean consistentes y se pueda mantener una memoria de entrenamiento. El segundo caso es cuando no existe un modelo entrenado, para este se busca crear un nuevo modelo de entrenamiento para el cual se usan las primeras capas del codigo de reconocimiento de imagenes "Alexnet" y se especifican opciones de entrenamiento como las epocas de entrenamiento, la frecuencia de validación y las imagenes para entrenar. La manipulación de estas opciones y el entrenamiento con imagenes aleatorias pueden permitir un modelo de entrenamiento con una precision alta o en el caso del sistema presentado, un modelo con 100% de precisión.
 
