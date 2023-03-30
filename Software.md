@@ -40,6 +40,49 @@ def recortaPuzzles(left, top, right, bottom, name):
   #Save the cropped image to a file in the "predicciones" folder
   img_cropped.save("predicciones/" + name + ".jpg")
   return img_cropped
+
+def takePhoto():
+  #Conecta con la camara
+  cap = cv2.VideoCapture(0)
+
+  #Obtiene el ancho y alto de la imagen
+  ret, frame = cap.read()
+
+  #Guarda la imagen
+  cv2.imwrite("Captura_Piezas.jpg", frame)
+  cap.release()
+
+def allPuzzles():
+  ancho = 60
+  alto = 55
+
+  refX1 = 130
+  refX2 = refX1+ancho
+  refY1 = 85
+  refY2 = refY1+alto
+
+  Izq1 = recortaPuzzles(refX1, refY1, refX2, refY2, "A") #Ancho: 60, Alto: 55
+  Izq2 = recortaPuzzles(refX1, refY1 + alto, refX2, refY2 + alto, "B")
+  Izq3 = recortaPuzzles(refX1 - 0.075*ancho, refY1 + 1.9*alto, refX2 - 0.075*ancho, refY2 + 1.9*alto, "C")
+  Izq4 = recortaPuzzles(refX1 - 0.075*ancho, refY1 + 2.7*alto, refX2 - 0.075*ancho, refY2 + 2.7*alto, "D")
+  Izq5 = recortaPuzzles(refX1 - 0.125*ancho, refY1 + 3.7*alto, refX2 - 0.125*ancho, refY2 + 3.7*alto, "E")
+  Izq6 = recortaPuzzles(refX1 - 0.125*ancho, refY1 + 4.6*alto, refX2 - 0.125*ancho, refY2 + 4.6*alto, "F")
+
+  ancho = 55
+  alto = 50
+
+  refX1 = 465
+  refX2 = refX1+ancho
+  refY1 = 90
+  refY2 = refY1+alto
+
+  Der1 = recortaPuzzles(refX1, refY1, refX2, refY2, "G")
+  Der2 = recortaPuzzles(refX1, refY1 + alto, refX2, refY2 + alto, "H")
+  Der3 = recortaPuzzles(refX1 - 0*ancho, refY1 + 2*alto, refX2 - 0*ancho, refY2 + 2*alto, "I")
+  Der4 = recortaPuzzles(refX1 - 0*ancho, refY1 + 3*alto, refX2 - 0*ancho, refY2 + 3*alto, "J")
+  Der5 = recortaPuzzles(refX1 - 0*ancho, refY1 + 4*alto, refX2 - 0*ancho, refY2
++ 4*alto, "K")
+  Der6 = recortaPuzzles(refX1 - 0*ancho, refY1 + 4.75*alto, refX2 - 0*ancho, refY2 + 4.75*alto, "L")
 ```
 
 ## Inteligencia Artificial
