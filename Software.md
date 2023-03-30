@@ -40,7 +40,8 @@ def recortaPuzzles(left, top, right, bottom, name):
   #Save the cropped image to a file in the "predicciones" folder
   img_cropped.save("predicciones/" + name + ".jpg")
   return img_cropped
-
+```
+```py
 def takePhoto():
   #Conecta con la camara
   cap = cv2.VideoCapture(0)
@@ -51,7 +52,8 @@ def takePhoto():
   #Guarda la imagen
   cv2.imwrite("Captura_Piezas.jpg", frame)
   cap.release()
-
+```
+```py
 def allPuzzles():
   ancho = 60
   alto = 55
