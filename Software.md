@@ -88,6 +88,28 @@ def allPuzzles():
 ```
 
 ## Inteligencia Artificial
+```m
+function [out1,out2,out3,out4,out5,out6,out7,out8,out9,out10,out11,out12] = AI(ruta)
+% Definir el tamaño de entrada de las imágenes
+inputSize = [227 227 3];
+% Verificar si ya existen los datos del modelo entrenado
+if exist('modelo_entrenado.mat', 'file')
+  % Cargar los datos del modelo desde el archivo
+  load('modelo_entrenado.mat');
+else
+  % Crear y entrenar la red neuronal
+  imds = imageDatastore('Imagenes', ...
+    'IncludeSubfolders',true, ...
+    'LabelSource','foldernames');
+[imdsTrain,imdsValidation] = splitEachLabel(imds,0.7,'randomized');
+prediccionesImds = imageDatastore('predicciones');
+numTrainImages = numel(imdsTrain.Labels);
+idx = randperm(numTrainImages,10);
+% LOAD PRETRAINED
+net = alexnet;
+```
+En esta sección del programa se tienen dos opciones, si ya se tiene un modelo entrenado se hace uso de este para que los resultados sean consistentes y se pueda mantener una memoria de entrenamiento. El segundo caso es cuando no existe un modelo entrenado, para este se busca crear un nuevo modelo de entrenamiento para el cual se usan las primeras capas del codigo de reconocimiento de imagenes "Alexnet" y se especifican opciones de entrenamiento como las epocas de entrenamiento, la frecuencia de validación y las imagenes para entrenar. La manipulación de estas opciones y el entrenamiento con imagenes aleatorias pueden permitir un modelo de entrenamiento con una precision alta o en el caso del sistema presentado, un modelo con 100% de precisión.
+
 ## Comunicación API
 ## Proyección del Proceso
 
