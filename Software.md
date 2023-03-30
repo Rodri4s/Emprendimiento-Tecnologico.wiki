@@ -26,20 +26,20 @@ La primer parte del programa se basa en la comunicación con la WebCam y su acti
 ```py
 def recortaPuzzles(left, top, right, bottom, name):
   #Abre la imagen
-> img = Image.open("Captura_Piezas.jpg")
+  img = Image.open("Captura_Piezas.jpg")
 
-> print(img.size)
+  print(img.size)
 
-> #Corta la imagen
-> img_cropped = img.crop((left, top, right, bottom))
+  #Corta la imagen
+  img_cropped = img.crop((left, top, right, bottom))
 
-> #Create the "predicciones" folder if it doesn't exist
-> if not os.path.exists("predicciones"):
-> os.makedirs("predicciones")
+  #Create the "predicciones" folder if it doesn't exist
+  if not os.path.exists("predicciones"):
+  os.makedirs("predicciones")
 
-> #Save the cropped image to a file in the "predicciones" folder
-> img_cropped.save("predicciones/" + name + ".jpg")
-> return img_cropped
+  #Save the cropped image to a file in the "predicciones" folder
+  img_cropped.save("predicciones/" + name + ".jpg")
+  return img_cropped
 ```
 
 ## Inteligencia Artificial
