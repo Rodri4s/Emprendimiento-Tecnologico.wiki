@@ -184,7 +184,19 @@ end
 ```
 Finalmente, con la ayuda del modelo entrenado se hace la predicción de una carpeta especifica en la cual se almacenan imagenes para la solución de un proceso de ensamblado. Esta predicción se maneja en la variable YPred como una matriz por lo cual para el envio correcto de datos a el programa de solución de python se convierten los datos a enteros y se designan en diferentes variables.
 
-## Comunicación API
+## Comunicación API Engine
+```Matlab
+  result =
+result1,result2,result3,result4,result5,result6,result7,result8,result9,result10,
+result11,result12=m.AI("C:/Users/josav/Desktop/emprendimiento/predicciones",
+nargout=12)
+  print(result1,result2,result3,result4,result5,result6,result7,result8,result9
+,result10,result11,result12)
+  listPuzzle = list(result)
+  print(listPuzzle)
+```
+Utiliza el API Engine de Matlab para poder utilizar los resultados del programa anterior y ordenarlos en una lista para que luego puedan utilizarse estos valores por el secuenciador de imágenes. Esta parte del programa se encuentra en el main().
+
 ## Proyección del Proceso
 
 # [Regresar a Home](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki)
