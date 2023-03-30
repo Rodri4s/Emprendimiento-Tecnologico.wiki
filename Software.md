@@ -194,5 +194,8 @@ Finalmente, con la ayuda del modelo entrenado se hace la predicción de una carp
 Utiliza el API Engine de Matlab para poder utilizar los resultados del programa anterior y ordenarlos en una lista para que luego puedan utilizarse estos valores por el secuenciador de imágenes. Esta parte del programa se encuentra en el main().
 
 ## Proyección del Proceso
+Esta parte del programa se basa en utilizar la matriz generada por el API Engine para luego mostrar una imagen del tablero guardada en el proyector a la cual se le agregan dos tipo de cuadrados verdes:
+1. Este depende del secuenciador que cada vez que se muestra una ventanilla con la imagen del tablero, agrega un cuadrado verde que va de la mano de un orden predeterminado.
+2. Este siguiente cuadrado depende del índice de la matriz mencionada anteriormente, para que vaya colocándolo en base a la posición en la que se encuentran las piezas y también va de la mano del secuenciador del punto anterior.
 
 # [Regresar a Home](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki)
