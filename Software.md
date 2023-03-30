@@ -3,6 +3,7 @@
 En la imagen anterior se puede observar un diagrama de flujo que demuestra cómo se fue desarrollando la programación del proyecto a través de tres programas principales, los cuales se irán explicando más adelante.  
 
 Los programas realizados para este proyecto se realizaron en dos lenguajes de programación: **Python** y **Matlab.**
+## Librerías Importadas  
 ## Recolección de Piezas
 ## Inteligencia Artificial
 ## Comunicación API
