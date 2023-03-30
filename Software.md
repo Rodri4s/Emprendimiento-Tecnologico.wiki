@@ -354,4 +354,28 @@ def secuency(i, timer, lista):
     showImage(Der6, punto) 
 ```
 
+## Programa Principal
+```py
+def main():
+  #manda a llamar recolección
+  takePhoto()
+  allPuzzles()
+
+  # matlab
+  result = result1,result2,result3,result4,result5,result6,result7,result8,result9,result10,result11,result12=m.AI("C:/Users/josav/Desktop/emprendimiento/predicciones",
+nargout=12)
+  print(result1,result2,result3,result4,result5,result6,result7,result8,result9,result10,result11,result12)
+  listPuzzle = list(result)
+  print(listPuzzle)
+
+  # llamada a proyección
+    time = 1
+    matrixNum = 0
+    #Este imput es el que cambia con lo de Matlab
+    while True:
+      pieza = listPuzzle[matrixNum]
+      matrixNum += 1
+      print(pieza)
+```
+
 # [Regresar a Home](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki)
