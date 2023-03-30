@@ -151,6 +151,39 @@ end
 ```
 En esta sección del programa se tienen dos opciones, si ya se tiene un modelo entrenado se hace uso de este para que los resultados sean consistentes y se pueda mantener una memoria de entrenamiento. El segundo caso es cuando no existe un modelo entrenado, para este se busca crear un nuevo modelo de entrenamiento para el cual se usan las primeras capas del codigo de reconocimiento de imagenes "Alexnet" y se especifican opciones de entrenamiento como las epocas de entrenamiento, la frecuencia de validación y las imagenes para entrenar. La manipulación de estas opciones y el entrenamiento con imagenes aleatorias pueden permitir un modelo de entrenamiento con una precision alta o en el caso del sistema presentado, un modelo con 100% de precisión.
 
+```Matlab
+%% CLASIFY VALIDATION IMAGES
+
+YPred = classify(netTransfer, prediccionesImds);
+out1 = int64(YPred(1));
+
+out2=int64(YPred(2));
+out3=int64(YPred(3));
+out4=int64(YPred(4));
+out5=int64(YPred(5));
+out6=int64(YPred(6));
+out7=int64(YPred(7));
+out8=int64(YPred(8));
+out9=int64(YPred(9));
+out10=int64(YPred(10));
+out11=int64(YPred(11));
+out12=int64(YPred(12));
+disp(out1);
+disp(out2);
+disp(out3);
+disp(out4);
+disp(out5);
+disp(out6);
+disp(out7);
+disp(out8);
+disp(out9);
+disp(out10);
+disp(out11);
+disp(out12);
+end
+```
+Finalmente, con la ayuda del modelo entrenado se hace la predicción de una carpeta especifica en la cual se almacenan imagenes para la solución de un proceso de ensamblado. Esta predicción se maneja en la variable YPred como una matriz por lo cual para el envio correcto de datos a el programa de solución de python se convierten los datos a enteros y se designan en diferentes variables.
+
 ## Comunicación API
 ## Proyección del Proceso
 
