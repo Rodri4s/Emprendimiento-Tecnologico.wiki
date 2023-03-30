@@ -19,3 +19,5 @@ Como métricas relevantes para este proyecto, se pueden considerar las siguiente
 # Resultados
 Lo cual nos terminó dando las siguientes ganancias al implementar el sistema:  
 ![](https://github.com/Rodri4s/Emprendimiento-Tecnologico/blob/main/Imagenes/Resultados.jpg)
+
+# [Regresar a Home](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki)
